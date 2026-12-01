@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# AI / local working memory
+.workbuddy-ai/
+
+# Archives
+*.zip
+*.rar
+*.7z
+# Local tooling and credentials
+/.claude/
+/.codex-ppt-build/
+node_modules/
+.pytest_cache/
+/deepseek_api.txt
+
+# Local project administration
+/中期检查/
+/开题答辩/*签名*
+/开题答辩/*申报书*
+
+# Downloaded research assets
+/GPT_lib/papers/
+/GPT_lib/code/
+/GPT_lib/download_status.json
+/GPT_lib/library_manifest.json

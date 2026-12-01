@@ -1,0 +1,70 @@
+{
+  "checked_on": "2026-09-22",
+  "scope": "引用对话末尾的六条路线；第五条含 X-GridAgent 与 RePower 两项研究",
+  "projects": [
+    {
+      "id": "ts_agent",
+      "paper_title": "TS-Agent: Understanding and Reasoning Over Raw Time Series via Iterative Insight Gathering",
+      "paper_url": "https://arxiv.org/abs/2510.07432",
+      "pdf_url": "https://arxiv.org/pdf/2510.07432",
+      "code_url": null,
+      "code_status": "未在论文官方页核实到作者公开代码；对话引用的是较早版本题名"
+    },
+    {
+      "id": "timeart",
+      "paper_title": "TimeART: Towards Agentic Time Series Reasoning via Tool-Augmentation",
+      "paper_url": "https://arxiv.org/abs/2601.13653",
+      "pdf_url": "https://arxiv.org/pdf/2601.13653",
+      "code_url": null,
+      "code_status": "未在论文官方页核实到作者公开代码"
+    },
+    {
+      "id": "sociodojo",
+      "paper_title": "SocioDojo: Building Lifelong Analytical Agents with Real-world Text and Time Series",
+      "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5f7367f5686e6e1592e64209d172b91d-Abstract-Conference.html",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/5f7367f5686e6e1592e64209d172b91d-Paper-Conference.pdf",
+      "code_url": "https://github.com/chengjunyan1/SocioDojo",
+      "observed_main_commit": "ca5051c06f52c379474f98bc45d9dab4287040e4",
+      "code_archive_url": "https://github.com/chengjunyan1/SocioDojo/archive/refs/heads/main.zip",
+      "code_status": "作者公开 GitHub；MIT"
+    },
+    {
+      "id": "from_news_to_forecast",
+      "paper_title": "From News to Forecast: Integrating Event Analysis in LLM-Based Time Series Forecasting with Reflection",
+      "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6aef8bffb372096ee73d98da30119f89-Abstract-Conference.html",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/6aef8bffb372096ee73d98da30119f89-Paper-Conference.pdf",
+      "code_url": "https://github.com/daydreamer-amelia/From_News_to_Forecast",
+      "code_commit": "c285bc0744b5a21a3119cfb7042f5783e4a437d0",
+      "code_archive_url": "https://github.com/daydreamer-amelia/From_News_to_Forecast/archive/refs/heads/main.zip",
+      "code_status": "作者公开 GitHub；MIT"
+    },
+    {
+      "id": "x_gridagent",
+      "paper_title": "X-GridAgent: An LLM-Powered Agentic AI System for Assisting Power Grid Analysis",
+      "paper_url": "https://arxiv.org/abs/2512.20789",
+      "pdf_url": "https://arxiv.org/pdf/2512.20789",
+      "code_url": null,
+      "code_status": "未在论文官方页核实到作者公开代码"
+    },
+    {
+      "id": "repower",
+      "paper_title": "RePower: An LLM-driven autonomous platform for power system data-guided research",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12010440/",
+      "pdf_url": "https://www.research-collection.ethz.ch/bitstreams/ead11bea-7dd8-47be-a596-220c72d751a6/download",
+      "pdf_package_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12010440/supplementaryFiles",
+      "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12010440/fullTextXML",
+      "code_url": "https://doi.org/10.5281/zenodo.14216501",
+      "code_status": "论文声明原始代码和实验数据在 Zenodo；该档案需由下载脚本从 Zenodo API 查询具体文件"
+    },
+    {
+      "id": "anomamind",
+      "paper_title": "AnomaMind: Agentic Time Series Anomaly Detection with Tool-Augmented Reasoning",
+      "paper_url": "https://arxiv.org/abs/2602.13807",
+      "pdf_url": "https://arxiv.org/pdf/2602.13807",
+      "code_url": "https://github.com/ustc-time-series/AnomaMind",
+      "observed_main_commit": "bf2c0cb3aaeb5a47aa7acabd1714ce123ddcdaa1",
+      "code_archive_url": "https://github.com/ustc-time-series/AnomaMind/archive/refs/heads/main.zip",
+      "code_status": "论文作者所指仓库重定向到 ustc-time-series/AnomaMind；仓库 LICENSE 仅写有 MIT License 标题，条款文本未附"
+    }
+  ]
+}
